@@ -15,9 +15,13 @@ For more than a decade, he’s been in the private equity business and is the CE
 Since 2004, he has been in the principal investing primarily in manufacturing and consumer good sectors. He also has more than 15 years of extensive experience in strategic planning, revenue growth strategy, acquisition strategies, and business turnarounds and improvements.
 
 <b>Victor has also been successful in his studies. He holds a:</b>
+
 • Bachelor of Science in Electrical Engineering
+
 • Bachelor of Arts in Geology with Mathematics
+
 • Master of Science in Engineering
+
 • Master of Business Administration in Finance & Operations Management
 
 He is in the Wharton Fellows Program at the Wharton School of the University of Pennsylvania. He is also a recent graduate of the prominent CEO Program of The Wharton School in United States, IESE Business School in Spain, and CEIBS in China.
